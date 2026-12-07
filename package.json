@@ -27,7 +27,7 @@
     "@chat-adapter/tests": "4.44.0",
     "@types/node": "26.6.6",
     "@vercel/functions": "3.10.5",
-    "chat": "4.44.0",
+    "chat": "4.45.0",
     "eslint": "10.14.0",
     "markdownlint-cli2": "0.24.0",
     "prettier": "3.9.10",
