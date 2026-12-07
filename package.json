@@ -32,7 +32,7 @@
     "markdownlint-cli2": "0.24.0",
     "prettier": "3.9.10",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.1",
+    "typescript-eslint": "8.74.0",
     "vercel": "65.9.0",
     "vitest": "5.1.0",
     "zod": "4.6.7"
