@@ -174,7 +174,7 @@ importers:
         version: 4.44.0(zod@4.6.7)
       '@chat-adapter/tests':
         specifier: 4.44.0
-        version: 4.44.0(chat@4.44.0(zod@4.6.7))(vitest@5.1.0(@edge-runtime/vm@3.2.0)(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.27.0)(tsx@4.21.0)))
+        version: 4.44.0(chat@4.45.0(zod@4.6.7))(vitest@5.1.0(@edge-runtime/vm@3.2.0)(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.27.0)(tsx@4.21.0)))
       '@types/node':
         specifier: 26.6.6
         version: 26.6.6
@@ -182,8 +182,8 @@ importers:
         specifier: 3.10.5
         version: 3.10.5(ws@8.22.1)
       chat:
-        specifier: 4.44.0
-        version: 4.44.0(zod@4.6.7)
+        specifier: 4.45.0
+        version: 4.45.0(zod@4.6.7)
       eslint:
         specifier: 10.14.0
         version: 10.14.0
@@ -227,8 +227,8 @@ importers:
         specifier: 3.9.1
         version: 3.9.1
       chat:
-        specifier: 4.44.0
-        version: 4.44.0(zod@4.6.7)
+        specifier: 4.45.0
+        version: 4.45.0(zod@4.6.7)
       redis:
         specifier: 5.12.1
         version: 5.12.1
@@ -257,6 +257,10 @@ packages:
 
   '@chat-adapter/catalog@4.44.0':
     resolution: {integrity: sha512-UtpW5mMgIjYBRDIgxJKh+tfnlFe0GjLsFG5MPPUDA5b/PggSOAt00TFr0xF6UIXXh1SaK3V1u3FiXyM2sdnaJQ==}
+    engines: {node: '>=20'}
+
+  '@chat-adapter/catalog@4.45.0':
+    resolution: {integrity: sha512-oP8ySvXTYRVRIusTehLTvpwynMLkEcaFZBASZRDDfNFZzSO02xQX1kVgMAz4VbtiMTMU6k01tjZE4KEDbrmonA==}
     engines: {node: '>=20'}
 
   '@chat-adapter/shared@4.44.0':
@@ -1762,6 +1766,21 @@ packages:
 
   chat@4.44.0:
     resolution: {integrity: sha512-DGVc9yV1ifOJFpe8Pz6BAoOBVT7/iI/7kkMuB+ZUrpyQ1iw1ElibxyvYBx7tEo1qPl6w510+Acvt1XSVPSgKjA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      ai: ^6.0.182 || ^7.0.0
+      workflow: ^5.0.0-beta.35
+      zod: ^3.0.0 || ^4.0.0
+    peerDependenciesMeta:
+      ai:
+        optional: true
+      workflow:
+        optional: true
+      zod:
+        optional: true
+
+  chat@4.45.0:
+    resolution: {integrity: sha512-7p1fkEupHEqYhXmSxLnHcK4hWEg93182/F2YxHSwqc7xtF4mekmG9EuJjRYX3aNEJJa2Rvu48A1f3ulOxxHIrA==}
     engines: {node: '>=20'}
     peerDependencies:
       ai: ^6.0.182 || ^7.0.0
@@ -3328,6 +3347,8 @@ snapshots:
 
   '@chat-adapter/catalog@4.44.0': {}
 
+  '@chat-adapter/catalog@4.45.0': {}
+
   '@chat-adapter/shared@4.44.0(zod@4.6.7)':
     dependencies:
       chat: 4.44.0(zod@4.6.7)
@@ -3364,9 +3385,9 @@ snapshots:
       - workflow
       - zod
 
-  '@chat-adapter/tests@4.44.0(chat@4.44.0(zod@4.6.7))(vitest@5.1.0(@edge-runtime/vm@3.2.0)(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.27.0)(tsx@4.21.0)))':
+  '@chat-adapter/tests@4.44.0(chat@4.45.0(zod@4.6.7))(vitest@5.1.0(@edge-runtime/vm@3.2.0)(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.27.0)(tsx@4.21.0)))':
     dependencies:
-      chat: 4.44.0(zod@4.6.7)
+      chat: 4.45.0(zod@4.6.7)
       vitest: 5.1.0(@edge-runtime/vm@3.2.0)(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.27.0)(tsx@4.21.0))
 
   '@edge-runtime/format@2.2.1': {}
@@ -4751,6 +4772,21 @@ snapshots:
   chat@4.44.0(zod@4.6.7):
     dependencies:
       '@chat-adapter/catalog': 4.44.0
+      '@workflow/serde': 4.1.0-beta.2
+      mdast-util-to-string: 4.0.0
+      remark-gfm: 4.0.1
+      remark-parse: 11.0.0
+      remark-stringify: 11.0.0
+      remend: 1.4.0
+      unified: 11.0.5
+    optionalDependencies:
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - supports-color
+
+  chat@4.45.0(zod@4.6.7):
+    dependencies:
+      '@chat-adapter/catalog': 4.45.0
       '@workflow/serde': 4.1.0-beta.2
       mdast-util-to-string: 4.0.0
       remark-gfm: 4.0.1
